@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>For You 💕</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Quicksand:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- HERO SECTION -->
+  <section id="hero">
+    <div class="stars"></div>
+    <div id="hearts-container"></div>
+
+    <div class="hero-content">
+      <div class="plushie-wrap">
+        <div class="glow-ring"></div>
+        <span class="plushie">🧸</span>
+      </div>
+
+      <h1 class="title">For <span class="pink">You</span> 💕</h1>
+      <p class="subtitle">Something I've been wanting to say...</p>
+
+      <div class="msg-box">
+        <span class="msg-icon">💌</span>
+        <p>
+          Hey...💗<br><br>
+          Hey, this is the last Sunday of May. I just want to say thank you for being part of my May. Thank you for the moments, the conversations, the memories, and even the little things that somehow made this month feel different.
+
+I know not everything is perfect, and maybe we’re still figuring things out, but I appreciate your presence more than you probably know. Somehow, this month felt a little lighter, a little more meaningful because you were part of it.
+
+As May comes to an end, I just want you to know that I’m genuinely grateful. No matter what happens next, I’ll always appreciate the fact that you became part of this chapter. Maybe this is just one month in a long story, or maybe it’s the start of something we’ll someday look back on and smile about.
+
+So yeah, thank you for being part of my May. I hope the next chapters bring more good memories, more laughter, and more moments worth keeping.
+.🌸
+        </p>
+        <span class="msg-sig">— Para sa 'yo, palagi 💕</span>
+      </div>
+
+      <div class="scroll-hint">
+        <span>Scroll down para sa more 💫</span>
+        <div class="arrow">↓</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CARDS SECTION -->
+  <section id="cards">
+    <h2 class="section-title">Click each card for me 🌷</h2>
+    <p class="section-sub">May surprise ako sa bawat isa...</p>
+
+    <div class="cards-grid">
+
+      <div class="card" onclick="openModal('m1')">
+        <div class="card-img-wrap">
+          <img src="pic1.png.png" alt="Card 1" />
+          <div class="card-overlay"><span class="click-badge">✦ Click Me ✦</span></div>
+        </div>
+        <p class="card-label">🌸 Para sa Iyong Ngiti</p>
+      </div>
+
+      <div class="card" onclick="openModal('m2')">
+        <div class="card-img-wrap">
+          <img src="pic2.png.png" alt="Card 2" />
+          <div class="card-overlay"><span class="click-badge">✦ Click Me ✦</span></div>
+        </div>
+        <p class="card-label">🌷 Para sa Iyong Kalooban</p>
+      </div>
+
+      <div class="card" onclick="openModal('m3')">
+        <div class="card-img-wrap">
+          <img src="pic3.png.png" alt="Card 3" />
+          <div class="card-overlay"><span class="click-badge">✦ Click Me ✦</span></div>
+        </div>
+        <p class="card-label">🐾 Para sa Iyong Saya</p>
+      </div>
+
+      <div class="card" onclick="openModal('m4')">
+        <div class="card-img-wrap">
+          <img src="pic4.png.png" alt="Card 4" />
+          <div class="card-overlay"><span class="click-badge">✦ Click Me ✦</span></div>
+        </div>
+        <p class="card-label">⭐ Para sa Iyong Puso</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- MODALS -->
+  <div class="modal-bg" id="m1" onclick="closeModal('m1')">
+    <div class="modal-box" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeModal('m1')">✕</button>
+      <div class="modal-emoji">🌸</div>
+      <h3>Your Smile </h3>
+      <p>
+        Yung ngiti mo? It's the most beautiful thing I've ever seen.
+        Hindi ka alam kung gaano kaganda ang epekto niya —
+        kahit isang ngiti mo lang, nagliliwanag na ang buong araw ko. 🌷
+        Huwag mong itago 'yon ha? Laging ipakita mo 'yan sa mundo.
+      </p>
+      <div class="modal-footer">💕 Ikaw ❤️</div>
+    </div>
+  </div>
+
+  <div class="modal-bg" id="m2" onclick="closeModal('m2')">
+    <div class="modal-box" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeModal('m2')">✕</button>
+      <div class="modal-emoji">🌷</div>
+      <h3> Your are Enough</h3>
+      <p>
+        Alam mo ba na kahit sa mga araw na feeling mo hindi ka okay,
+        lagi kang okay sa akin? You are enough — exactly as you are.
+        Hindi mo kailangang maging perpekto para mahalin ng tao. 🤍
+        Kasama mo ako sa lahat ng bagay.
+      </p>
+      <div class="modal-footer">💕 Lagi 🌷</div>
+    </div>
+  </div>
+
+  <div class="modal-bg" id="m3" onclick="closeModal('m3')">
+    <div class="modal-box" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeModal('m3')">✕</button>
+      <div class="modal-emoji">🐾</div>
+      <h3>Always here</h3>
+      <p>
+        Sana lagi kang masaya. Gusto ko na kahit anong mangyari,
+        may dahilan kang tumawa araw-araw. 🧸
+        Kung kailangan mo ng tao para magpatawa o pakinggan ka —
+        nandito lang ako, palagi.
+      </p>
+      <div class="modal-footer">💕 Always here 🫂</div>
+    </div>
+  </div>
+
+  <div class="modal-bg" id="m4" onclick="closeModal('m4')">
+    <div class="modal-box" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeModal('m4')">✕</button>
+      <div class="modal-emoji">⭐</div>
+      <h3>Always You</h3>
+      <p>
+        Ikaw ang dahilan kung bakit ginawa ko 'tong lahat. 💗
+        Mahal kita — hindi lang basta-basta, kundi yung kind ng pagmamahal
+        na hindi mapipigilan, hindi mapapawi ng panahon.
+        You have my whole heart. 🌟
+      </p>
+      <div class="modal-footer">💕 Forever 💗</div>
+    </div>
+  </div>
+
+  <!-- YOUTUBE AUTOPLAY (hidden) -->
+  <div id="yt-hidden">
+    <iframe
+      id="yt-frame"
+      src="https://www.youtube.com/embed/PLrd-rILKtc?autoplay=1&loop=1&playlist=PLrd-rILKtc&enablejsapi=1"
+      allow="autoplay; encrypted-media"
+      allowfullscreen
+      frameborder="0">
+    </iframe>
+  </div>
+
+  <!-- Music Player Badge -->
+  <div id="music-badge" title="Click if music did not start">
+    <span class="music-spin">🎵</span>
+    <span class="music-text">Now playing for you...</span>
+    <span class="music-notes">♪ ♫ ♪</span>
+  </div>
+
+  <script src="/js/script.js"></script>
+</body>
+</html>
